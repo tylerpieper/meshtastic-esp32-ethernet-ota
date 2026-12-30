@@ -55,7 +55,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
           git remote add upstream https://github.com/meshtastic/esp32-unified-ota.git || true
-          git fetch upstream main --tags
+          git fetch upstream main --no-tags
 
           UPSTREAM_SHA=$(git rev-parse --short upstream/main)
           echo "upstream_sha=$UPSTREAM_SHA" >> "$GITHUB_OUTPUT"
